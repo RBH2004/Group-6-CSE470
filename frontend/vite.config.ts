@@ -8,8 +8,8 @@ export default defineConfig(({ command }) => ({
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
-  // The production build is served by NestJS at /app (see src/main.ts), so its asset URLs need that prefix.
-  base: command === 'build' ? '/app/' : '/',
+  // Vercel serves the frontend at root (/). Local NestJS serves it at /app.
+  base: process.env.VERCEL === '1' ? '/' : command === 'build' ? '/app/' : '/',
   build: {
     rollupOptions: {
       output: {
