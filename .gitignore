@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# NestJS / TypeScript build output
+dist/
+frontend/dist/
+
+# Environment variables (sensitive)
+.env
+
+# TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# npm lockfile
+package-lock.json
+
+# NestJS CLI config
+nest-cli.json
+
+# Production build (frontend)
+frontend/index.html  # Only if it's a SPA; otherwise keep
+
+# Runtime artifacts from python-service
+python-service/__pycache__/
+python-service/*.pyc
+
+# Vite environment
+frontend/.env*
